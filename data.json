@@ -1,25 +1,25 @@
 {
     "messages": {
-        "pre": "Day 1 of the event starts at ",
-        "inter": "Come back for Day 2 at ",
+        "pre": "Day 1 of the October replay event starts at ",
+        "inter": "Come back for Day 2's replay at ",
         "post": "The event has ended, come by for our next event!",
         "logo": true,
         "logoName": "TNS_Icon_v1.0_Transparent.webp",
         "customTitle": true,
-        "title": "Spirit Of The Symphony",
-        "customTagline": false,
-        "tagline": "Spooky Month"
+        "title": "Spirit Of The Symphony [Replay]",
+        "customTagline": true,
+        "tagline": "Spooky Month but again!"
     },
     "displayActive": [
         {
             "name": "Day 1",
-            "start": 1793397600,
-            "finish": 1793419200
+            "start": 1797030000,
+            "finish": 1797051600
         },
         {
             "name": "Day 2",
-            "start": 1793484000,
-            "finish": 1793505600
+            "start": 1797116400,
+            "finish": 1797138000
         }
     ],
     "instances": [
@@ -38,7 +38,7 @@
         {
             "name": "Grimm Stone",
             "instanceId": 1,
-            "startTime": 1793397600,
+            "startTime": 1797030000,
             "setLength": 60,
             "logoName": "Spirit Of The Symphony/DJ_Grimmy_Updated_Logo_Lit-1.webp",
             "genre": "Electro Swing",
@@ -54,7 +54,7 @@
         {
             "name": "Galdyr",
             "instanceId": 1,
-            "startTime": 1793401200,
+            "startTime": 1797033600,
             "setLength": 60,
             "logoName": "Spirit Of The Symphony/galdyr_full-restransparent-1.webp",
             "genre": "Liquid Drum n' Bass",
@@ -72,7 +72,7 @@
         {
             "name": "RE_SHVDE",
             "instanceId": 2,
-            "startTime": 1793404800,
+            "startTime": 1797037200,
             "setLength": 60,
             "logoName": "Spirit Of The Symphony/RE_SHADELOGO2Transparent.png",
             "genre": "Dark Club",
@@ -91,7 +91,7 @@
         {
             "name": "Weyerless",
             "instanceId": 2,
-            "startTime": 1793408400,
+            "startTime": 1797040800,
             "setLength": 60,
             "logoName": "Spirit Of The Symphony/Wey_Logo_6k.png",
             "genre": "Drum n' Bass",
@@ -107,7 +107,7 @@
         {
             "name": "Ichy",
             "instanceId": 1,
-            "startTime": 1793412000,
+            "startTime": 1797044400,
             "setLength": 60,
             "logoName": "Spirit Of The Symphony/image-24-1.webp",
             "genre": "Jersey's Club / Baile Funk / 140",
@@ -123,7 +123,7 @@
         {
             "name": "BirdBrain",
             "instanceId": 1,
-            "startTime": 1793415600,
+            "startTime": 1797048000,
             "setLength": 60,
             "logoName": "Spirit Of The Symphony/BlankUpdatedBirdBrain.webp",
             "genre": "Experimental Deep Dub",
@@ -139,7 +139,7 @@
         {
             "name": "VAT",
             "instanceId": 1,
-            "startTime": 1793484000,
+            "startTime": 1797116400,
             "setLength": 60,
             "logoName": "Spirit Of The Symphony/Vat_Logo colored(1).png",
             "genre": "Psytrance",
@@ -155,7 +155,7 @@
         {
             "name": "GRN",
             "instanceId": 1,
-            "startTime": 1793487600,
+            "startTime": 1797120000,
             "setLength": 60,
             "logoName": "Spirit Of The Symphony/21279-1.webp",
             "genre": "UKG / UK Bass / 140 / Global Club",
@@ -171,7 +171,7 @@
         {
             "name": "Draven",
             "instanceId": 2,
-            "startTime": 1793491200,
+            "startTime": 1797123600,
             "setLength": 60,
             "logoName": "Spirit Of The Symphony/draven-logo-2026_namegradient-1.webp",
             "genre": "Midtempo",
@@ -187,7 +187,7 @@
         {
             "name": "Otomiru",
             "instanceId": 2,
-            "startTime": 1793494800,
+            "startTime": 1797127200,
             "setLength": 60,
             "logoName": "Spirit Of The Symphony/eee-1.webp",
             "genre": "Hard Techno / Schranz",
@@ -203,7 +203,7 @@
         {
             "name": "Mikish",
             "instanceId": 1,
-            "startTime": 1793498400,
+            "startTime": 1797130800,
             "setLength": 60,
             "logoName": "Spirit Of The Symphony/color_bg-none.png",
             "genre": "Crossbreed, Industrial Hardcore, Hard DnB",
@@ -219,7 +219,7 @@
         {
             "name": "Pythax",
             "instanceId": 1,
-            "startTime": 1793502000,
+            "startTime": 1797134400,
             "setLength": 60,
             "logoName": "Spirit Of The Symphony/Lorem_Ipsum-1.png",
             "genre": "Dubstep / Tearout / Trap / 140",
